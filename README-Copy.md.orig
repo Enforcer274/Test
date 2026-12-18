@@ -1,0 +1,9 @@
+hello this is an edit
+this is line 2
+lets ammend this 
+Check out test
+<<<<<<< HEAD
+Branch 1
+=======
+Banch 2
+>>>>>>> temp
